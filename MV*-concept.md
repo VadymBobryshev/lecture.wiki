@@ -1,0 +1,4 @@
+MVI
+MVVM
+MPV
+MVC
