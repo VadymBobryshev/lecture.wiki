@@ -1,1 +1,2 @@
-f
+- MVI for event-heavy interactions from View
+- MVVM for display-focused apps. 
